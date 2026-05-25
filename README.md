@@ -1,2 +1,2 @@
-# Thotaswathi
-data analysis  and phyton practice
+                                              # Thotaswathi
+                                               Medical coder 
